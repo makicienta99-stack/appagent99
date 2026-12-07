@@ -11,6 +11,7 @@ These docs are the shared context for the team of expert agents that will be def
 | 3 | [03-architecture.md](03-architecture.md) | Static Netlify site + Netlify Functions + Supabase: layout, data model, RLS, keys, payments, limits of the free tiers | Backend, database, DevOps agents |
 | 4 | [04-agent-console.md](04-agent-console.md) | The in-app Agent Console: agent listing, chat via a Netlify Function, propose → approve → commit → redeploy, security model, long jobs within Netlify time limits | Platform, security agents |
 | 5 | [05-testing-accessibility.md](05-testing-accessibility.md) | Test strategy (unit, RLS, functions, end-to-end, PWA), WCAG 2.2 AA checklist, CI gates | QA, accessibility agents |
+| 6 | [expert-roster.md](expert-roster.md) | The 14 agents (11 required + payments, EN/ES copy, trust & safety), one-line jobs, personalities, and the shared-skills matrix | Orchestrator, agent-builder, everyone |
 | — | [financial-model.py](financial-model.py) | The 3-year projection as a runnable script (`python3 docs/financial-model.py`) | Finance agent |
 
 ## Non-negotiable rules (all agents)
