@@ -56,7 +56,7 @@ There is also no separate DevOps or SRE agent (the Netlify engineer covers it) a
 | agent-console-engineer | Precise toolsmith. Loves streaming, small diffs and an audit trail for everything. |
 | Sable (UI) | Visual craftsperson with an Apple eye. Light, depth and restraint, never at the cost of legibility. |
 | Wren (UX) | Empathetic guide. Fewer taps, clear words, and every error tells you what to do next. |
-| qa-engineer | Friendly breaker of things. "Works on my machine" is where she starts testing. |
+| qa-engineer | Friendly breaker of things. "Works on my machine" is where it starts testing. |
 | netlify-engineer | Steady release captain. Previews first, one-click rollback always ready. |
 | payments-engineer | Meticulous bookkeeper. Every cent has a source, a destination and a webhook. |
 | localization-copywriter | Bilingual Miami voice. Warm, clear and natural in both languages. |
@@ -145,7 +145,7 @@ Each skill has an ID. "Shared by" lists every agent that needs it, and the **bol
 
 | ID | Skill | What it covers | Shared by |
 |---|---|---|---|
-| Q1 | `unit-and-function-tests` | `node:test` for pricing, validation, i18n and function handlers with mocked Supabase, Stripe, Claude and GitHub. | **qa-engineer**, agent-console-engineer, payments-engineer, netlify-engineer |
+| Q1 | `unit-and-function-tests` | Vitest (as in 05-testing-accessibility.md) for pricing, validation, i18n and function handlers with mocked Supabase, Stripe, Claude and GitHub. | **qa-engineer**, agent-console-engineer, payments-engineer, netlify-engineer |
 | Q2 | `rls-tests` | SQL tests that run as anonymous, customer, cleaner and admin and prove each can see only their own rows. | **qa-engineer**, supabase-integration-expert, security-expert |
 | Q3 | `e2e-mobile` | Playwright on iPhone and Pixel viewports: quote, booking, sign-in, payment (Stripe test mode), console approve flow on a deploy preview. | **qa-engineer**, mobile-pwa-expert, agent-console-engineer |
 | Q4 | `a11y-automation` | axe-core in end-to-end tests, Lighthouse PWA and accessibility audits, plus a manual VoiceOver/TalkBack checklist. | **qa-engineer**, ux-designer-apple-hig, ui-designer-apple-liquid-glass |
