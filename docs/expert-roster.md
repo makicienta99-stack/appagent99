@@ -8,7 +8,7 @@ This file names the experts (agents) needed to design, build, test and deploy Cl
 
 ## 1. The roster
 
-**Required roles (11).** These were adapted from the Beach Day template. The Open-Meteo API expert becomes the **Supabase integration expert**, because Supabase is CleanConnect's one core outside API.
+**Required roles (11).** The API integration expert is the **Supabase integration expert**, because Supabase is CleanConnect's one core outside API.
 
 | # | Agent (slug) | Role | One-line job | Model | Proposes code? |
 |---|---|---|---|---|---|
@@ -37,9 +37,9 @@ This file names the experts (agents) needed to design, build, test and deploy Cl
 - A cleaner goes inside a customer's home, so vetting and dispute handling are core to the product.
 - South Florida is bilingual, so Spanish copy can't be left to machine translation at the end.
 
-**Considered and not added.** The `appagents` repo already has these agents. They fit the business but not design → build → test → deploy:
+**Considered and not added.** These roles fit the business but not design → build → test → deploy:
 - **Product lead:** the orchestrator plus Wren cover planning and acceptance criteria.
-- **Business analyst** and **growth marketer:** keep them for the business side, outside this build team.
+- **Business analyst** and **growth marketer:** useful later for the business side, outside this build team.
 
 There is also no separate DevOps or SRE agent (the Netlify engineer covers it) and no DBA (the Supabase expert covers it). Add a **data/analytics engineer** only once there is enough booking data to need dashboards.
 
@@ -193,15 +193,3 @@ Each skill has an ID. "Shared by" lists every agent that needs it, and the **bol
 - **Agent files and migrations are outside the console allow-list** (see [04-agent-console.md](04-agent-console.md)). So the agent-builder drafts new or improved agent files, and the Supabase expert drafts migrations. A human reviews and commits them. This is deliberate: an agent should never be able to rewrite its own instructions or the database's security.
 - **Function code, `netlify.toml` and `package.json` are also off-limits to console commits.** Changes there by the agent-console, Netlify and payments engineers go through a normal pull request that you review.
 - **Model cost:** the four Opus agents handle judgment-heavy work, and Sonnet handles building. Switch routine agents (localization, QA reruns) to `claude-haiku-5-5` if console spend gets high (see the budget limits in 04-agent-console.md §4.5).
-
-### 3.3 Mapping from the agents already in `appagents`
-
-| Existing agent | Becomes / merges into |
-|---|---|
-| product-lead | orchestrator (planning) + ux-designer-apple-hig (acceptance criteria for flows) |
-| frontend-pwa | mobile-pwa-expert |
-| supabase-data | supabase-integration-expert |
-| netlify-functions | netlify-engineer + agent-console-engineer |
-| qa-accessibility | qa-engineer (accessibility design moves to Wren and Sable) |
-| business-analyst | kept outside the build team (business side) |
-| growth-marketer | kept outside the build team (business side) |
